@@ -4,7 +4,7 @@
 [![CI](https://github.com/its-me/aur.ttcli/actions/workflows/ci.yaml/badge.svg)](https://github.com/its-me/aur.ttcli/actions/workflows/ci.yaml)
 [![Update](https://github.com/its-me/aur.ttcli/actions/workflows/update.yaml/badge.svg)](https://github.com/its-me/aur.ttcli/actions/workflows/update.yaml)
 
-Automated [AUR package](https://aur.archlinux.org/packages/ttcli) for [ttcli](https://github.com/j4y-w4lk3r/ttcli): new upstream versions are picked up daily, built, and published by the [AUR Package Automation Workflow](https://github.com/its-me/aur-workflow).
+Automated [AUR package](https://aur.archlinux.org/packages/ttcli) for [ttcli](https://github.com/j4y-w4lk3r/ttcli): new upstream versions are picked up daily, built, and published by the [AUR package automation workflow](https://github.com/its-me/aur-workflow).
 
 > TickTick CLI - tasks, lists, and pomodoro/focus records from the terminal, built from source.
 
